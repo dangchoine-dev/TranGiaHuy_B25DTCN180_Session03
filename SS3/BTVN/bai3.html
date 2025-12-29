@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Form Đăng Ký</title>
+</head>
+<body>
+    <form>
+        <br>
+        Họ và tên: <input type="text" name="hoten">
+        <br />
+        Email: <input type="email" name="email">
+        <br />
+        Ngày sinh: <input type="date" name="ngaysinh">
+        <br />
+        Giới tính: 
+        <input type="radio" name="gioitinh" value="Nam"> Nam
+        <input type="radio" name="gioitinh" value="Nữ"> Nữ
+        <br />
+        Số điện thoại: <input type="tel" name="sodienthoai">
+        <br />
+        Chuyên ngành: <input type="text" name="chuyennganh">
+        <br />
+        Năm nhập học: <input type="datetime" name="namnhaphoc">
+        <br />
+        Điểm GPA: <input type="number" name="gpa" step="0.1" min="0" max="4">
+        <br />
+        Địa chỉ: <input type="text" name="diachi">
+        <br />
+        Lớp học: 
+        <select name="lophoc">
+            <option>Lớp 1</option>
+            <option selected>Lớp 2</option>
+        </select>
+        <br />
+        Ngày đăng kí học: <input type="date" name="ngaydangkihoc">, 
+       <br />
+        
+        <input type="submit" value="Gửi thông tin">
+    </form>
+</body>
+</html>

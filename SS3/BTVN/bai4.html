@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <title>Form Đăng ký</title>
+  <style>
+    /* Đổi chút căn lề cho nhìn giống ảnh hơn (có thể bỏ đi nếu muốn thuần khiết HTML) */
+    body { font-family: Arial, sans-serif; }
+    .form-row { margin-bottom: 12px; display: flex; align-items: center; }
+    .form-row label { width: 220px; text-align: right; margin-right: 10px; }
+    .form-row input[type="text"],
+    .form-row input[type="date"],
+    .form-row input[type="email"],
+    .form-row textarea,
+    .form-row select { width: 320px; padding: 6px; }
+    .radio-group { display: inline-flex; gap: 20px; align-items: center; }
+    .btn { margin-top: 12px; padding: 8px 12px; }
+  </style>
+</head>
+<body>
+
+  <form action="#" method="post">
+    <div class="form-row">
+      <label for="hoten">Họ và tên:</label>
+      <input type="text" id="hoten" name="hoten" />
+    </div>
+
+    <div class="form-row">
+      <label for="ngaysinh">Ngày sinh:</label>
+      <input type="date" id="ngaysinh" name="ngaysinh" />
+    </div>
+
+    <div class="form-row">
+      <label>Giới tính:</label>
+      <div class="radio-group" aria-label="Giới tính">
+        <input type="radio" id="nam" name="gioitinh" value="Nam" />
+        <label for="nam">Nam</label>
+
+        <input type="radio" id="nu" name="gioitinh" value="Nữ" />
+        <label for="nu">Nữ</label>
+      </div>
+    </div>
+
+    <div class="form-row">
+      <label for="cccd">Số căn cước công dân:</label>
+      <input type="text" id="cccd" name="cccd" />
+    </div>
+
+    <div class="form-row">
+      <label for="cap">Ngày cấp:</label>
+      <input type="date" id="cap" name="cap" />
+    </div>
+
+    <div class="form-row">
+      <label for="noicap">Nơi cấp:</label>
+      <input type="text" id="noicap" name="noicap" />
+    </div>
+
+    <div class="form-row">
+      <label for="sdt">Số điện thoại:</label>
+      <input type="text" id="sdt" name="sdt" />
+    </div>
+
+    <div class="form-row">
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" />
+    </div>
+
+    <div class="form-row">
+      <label for="diachi">Địa chỉ thường trú:</label>
+      <textarea id="diachi" name="diachi" rows="3" cols="40"></textarea>
+    </div>
+
+    <div class="form-row">
+      <label for="diacong">Địa chỉ tạm trú:</label>
+      <textarea id="diacong" name="diacong" rows="3" cols="40"></textarea>
+    </div>
+
+    <div class="form-row">
+      <label>Loại căn cước công dân:</label>
+      <div class="radio-group" aria-label="Loại căn cước">
+        <input type="radio" id="moi" name="loaicccd" value="Căn cước công dân mới" />
+        <label for="moi">Căn cước công dân mới</label>
+
+        <input type="radio" id="cu" name="loaicccd" value="Căn cước công dân cũ" />
+        <label for="cu">Căn cước công dân cũ</label>
+      </div>
+    </div>
+
+    <div class="form-row">
+      <label for="dantoc">Dân tộc:</label>
+      <input type="text" id="dantoc" name="dantoc" />
+    </div>
+
+    <div class="form-row">
+      <label for="tongiao">Tôn giáo:</label>
+      <input type="text" id="tongiao" name="tongiao" />
+    </div>
+
+    <div class="form-row">
+      <label for="quoctich">Quốc tịch:</label>
+      <input type="text" id="quoctich" name="quoctich" value="Việt Nam" />
+    </div>
+
+    <div class="form-row">
+      <label for="hotencha">Họ tên cha/mẹ:</label>
+      <input type="text" id="hotencha" name="hotencha" />
+    </div>
+
+    <div class="form-row">
+      <label for="cccdme">Số CMND/CCCD của cha/mẹ:</label>
+      <input type="text" id="cccdme" name="cccdme" />
+    </div>
+
+    <div class="form-row">
+      <label for="tinhthanhpho">Tỉnh/Thành phố:</label>
+      <select id="tinhthanhpho" name="tinhthanhpho">
+        <option>Chọn Tỉnh/Thành phố</option>
+        <!-- Bạn có thể thêm các tùy chọn khác nếu muốn -->
+      </select>
+    </div>
+
+    <div class="form-row" style="justify-content:center;">
+      <button class="btn" type="submit">Gửi thông tin</button>
+    </div>
+  </form>
+
+</body>
+</html>
